@@ -286,14 +286,7 @@ For more detailed documentation, see:
 - Improved package structure
 - Enhanced documentation
 
-## Credits
 
-**Author**: Constantine
-**With assistance from**: Claude AI (Anthropic)
+**Author**: CraigTheWorst
 
-## Support
 
-For issues, questions, or contributions:
-
-- GitHub Issues: https://github.com/yourusername/goDark/issues
-- Pull Requests: https://github.com/yourusername/goDark/pulls
