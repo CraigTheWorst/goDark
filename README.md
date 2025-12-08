@@ -31,7 +31,7 @@ goDark is a powerful network stealth platform designed for security professional
 ```bash
 # Clone the repository
 cd ~/Documents
-git clone https://github.com/yourusername/goDark.git
+git clone https://github.com/CraigTheWorst/goDark.git
 cd goDark
 
 # Install dependencies
